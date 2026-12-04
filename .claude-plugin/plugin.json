@@ -1,0 +1,9 @@
+{
+  "name": "context-manager",
+  "version": "0.6.5",
+  "description": "A Mods pane with a Global tab and a tab for this folder: each lists mods, plugins, MCP servers and skills with an On/Off switch, and mods can also be opened, hidden or shown",
+  "author": {
+    "name": "Miguel Lins"
+  },
+  "types": "./types/index.d.ts"
+}

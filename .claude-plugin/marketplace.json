@@ -1,0 +1,14 @@
+{
+  "name": "context-manager",
+  "description": "A pane that turns plugins, skills, MCP servers and mods on or off for any scope",
+  "owner": {
+    "name": "Miguel Lins"
+  },
+  "plugins": [
+    {
+      "name": "context-manager",
+      "source": "./",
+      "description": "A pane that turns plugins, skills, MCP servers and mods on or off for any scope, with one click."
+    }
+  ]
+}
